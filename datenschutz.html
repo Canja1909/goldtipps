@@ -12,32 +12,36 @@
 Der Verantwortliche erhält über die App keine personenbezogenen Daten von dir.</p>
 
 <h2>3. Daten auf deinem Gerät</h2>
-<p>Einstellungen, die von dir eingetragenen API-Keys, Prognosen, Ergebnisse, Agenten-Einschätzungen und der Chat-Verlauf werden ausschließlich im app-privaten Speicher deines Geräts abgelegt.
-Du kannst sie in der App unter „Setup → Alle Daten löschen“ oder durch Deinstallation entfernen.</p>
+<p>Einstellungen, die von dir eingetragenen API-Keys, Prognosen, deine eigenen Tipps, das daraus berechnete Tipper-Profil, deine Angaben zur Tipprunde (Zahl der Mitspieler, Platz, Punkteabstand), deine Notizen zu Spielen, Ergebnisse, Bewertungen und Lektionen der KI und der Chat-Verlauf werden im app-privaten Speicher deines Geräts abgelegt. API-Keys sind dort verschlüsselt.
+Wenn du in den Android-Einstellungen die Google-Sicherung eingeschaltet hast, kann Android diese App-Daten in deinem eigenen Google-Konto sichern, damit sie nach einem Gerätewechsel erhalten bleiben. Der Verantwortliche hat darauf keinen Zugriff; abschalten kannst du die Sicherung in den Android-Einstellungen.
+Du kannst sie in der App unter „Mehr → Alle Daten löschen“ oder durch Deinstallation entfernen.</p>
 
 <h2>4. Abrufe bei Datenquellen</h2>
 <p>Um Spielpläne, Ergebnisse, Quoten und Statistiken zu laden, verbindet sich die App direkt von deinem Gerät mit den in den Einstellungen aktivierten Diensten:
-football-data.org, football-data.co.uk und optional ESPN, Fantasy Premier League, The Odds API, API-Football und OpenFootAPI.
+OpenLigaDB (Spielpläne und Ergebnisse, ohne Schlüssel) und, nur wenn du dort einen eigenen Schlüssel einträgst, The Odds API, football-data.org, API-Football und OpenFootAPI.
 Dabei erhalten diese Anbieter technisch bedingt deine IP-Adresse, Geräteinformationen der Anfrage und – falls nötig – deinen eigenen API-Key.
 Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der von dir gewünschten Funktion). Für die Verarbeitung bei diesen Anbietern gelten deren Datenschutzbestimmungen.</p>
 
 <h2>4a. Hintergrundabfragen</h2>
-<p>Ist die App geschlossen, prüft sie etwa alle 30 Minuten über das Android-System (WorkManager), ob getippte Spiele beendet sind, und zeigt das Ergebnis als Benachrichtigung.
-Dazu ruft sie – nur bei eingeschalteten inoffiziellen Quellen – öffentliche Spielstände bei ESPN ab; ESPN sieht dabei deine IP-Adresse. Außerdem erinnert sie höchstens einmal täglich an Spiele ohne gesperrte Prognose.</p>
+<p>Ist die App geschlossen, startet das Android-System (WorkManager) etwa alle 30 Minuten eine kurze Prüfung. Nur wenn du in den Einstellungen die Meldung zum Abpfiff einschaltest, ruft sie dabei öffentliche Ergebnisse
+bei OpenLigaDB ab und zeigt sie als Benachrichtigung; OpenLigaDB sieht dabei deine IP-Adresse. Schaltest du die Erinnerung ein, meldet sie sich höchstens einmal täglich, wenn neue Spiele anstehen. Beides ist ab Werk aus.</p>
 
 <h2>5. KI-Funktionen</h2>
-<p>Nur wenn du selbst einen Key einträgst, sendet die App Spieldaten aus der App und deine Fragen an den von dir gewählten KI-Anbieter (Groq, Google Gemini, OpenRouter oder einen eigenen Server).
-Die Übermittlung erfolgt direkt von deinem Gerät und auf deine Veranlassung (Art. 6 Abs. 1 lit. b DSGVO). Anbieter außerhalb der EU können Daten in Drittländern, insbesondere den USA, verarbeiten.
-In Gratis-Tarifen dürfen manche Anbieter Eingaben zur Verbesserung ihrer Modelle nutzen. Gib im Chat daher keine personenbezogenen Daten ein.
+<p>Die KI-Funktionen sind ausgeschaltet, bis du selbst einen Schlüssel (API-Key) einträgst und in der App für diesen Anbieter zustimmst. Danach sendet die App direkt von deinem Gerät an den gewählten Anbieter
+(Groq UK Limited, Großbritannien, und Groq LLC, USA; Google Ireland Limited und Google LLC, USA; OpenRouter, Inc., USA) Spielpaarungen mit Prognosewerten, Form, Tabelle, Ausfällen und Ergebnissen, deine Notizen zu Spielen, Auswertungen dazu und deine Fragen im Chat. Lässt du deinen Rückblick auf einen Spieltag von der KI formulieren, sendet die App dafür die Paarungen deines besten und deines teuersten Tipps, ob dabei Glück oder Pech im Spiel war, und einen Ratschlag aus deinem Tipper-Profil.
+Dein Name, deine E-Mail-Adresse und dein Kaufstatus werden nicht mitgesendet. Der Anbieter erhält technisch bedingt deine IP-Adresse und deinen Schlüssel und kennt dein Konto bei ihm. Trägst du einen eigenen Server ein, gehen die Daten nur dorthin.
+Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Du kannst sie jederzeit unter „Mehr → API-Keys“ für die Zukunft zurücknehmen; die App sendet dann nichts mehr an diesen Anbieter.
+Die Anbieter können Daten in den USA verarbeiten. Betreiber von Gratis-Modellen bei OpenRouter dürfen Eingaben teils zum Training nutzen. Schreib in Notizen und Fragen daher keine personenbezogenen Daten.
 KI-Antworten sind in der App gekennzeichnet und können über „Melden“ an den Verantwortlichen gemeldet werden; dabei öffnet sich dein E-Mail-Programm mit dem gemeldeten Text, den du vor dem Senden prüfen kannst.</p>
 
 <h2>5a. Käufe (GoldTipps Pro)</h2>
-<p>Den Kauf von GoldTipps Pro wickelt Google Play ab (Google Commerce Limited, Irland); dabei gilt die Datenschutzerklärung von Google.
+<p>Den Kauf von GoldTipps Pro wickelt Google Play (Google Commerce Limited, Irland) im Auftrag des Verantwortlichen ab; dabei gilt die Datenschutzerklärung von Google.
 Die App fragt bei Google Play nur ab, ob für dein Google-Konto ein Pro-Kauf besteht, und speichert dieses Ergebnis auf deinem Gerät.
 Der Verantwortliche erhält über die App keine Zahlungsdaten; Google stellt ihm lediglich anonymisierte Verkaufs- und Auszahlungsberichte bereit.</p>
 
 <h2>6. Berechtigungen</h2>
-<p>Internet (Datenabruf), Käufe über Google Play, Benachrichtigungen (Erinnerungen vor Spieltagen, nur nach deiner Zustimmung) und Zwischenablage (nur beim Tippen auf „Einfügen“ im Einrichtungs-Assistenten).</p>
+<p>Internet (Datenabruf), Käufe über Google Play, Benachrichtigungen (Erinnerungen vor Spieltagen, nur nach deiner Zustimmung) und Zwischenablage (nur wenn du auf „Einfügen“ oder „Meine Tipps kopieren“ tippst).
+Teilst du dein Duell als Bild, öffnet sich der Teilen-Dialog von Android; das Bild zeigt nur Spieltag und Punkte und geht an die App, die du dort auswählst.</p>
 
 <h2>7. Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15–21 DSGVO) sowie das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde.
@@ -45,5 +49,5 @@ Da beim Verantwortlichen keine Daten über dich gespeichert sind, betreffen dies
 
 <h2>8. Minderjährige</h2>
 <p>Die App ist erst ab 18 Jahren bestimmt.</p>
-<p><small>Stand: 02.12.2026</small></p>
+<p><small>Stand: 29.12.2026</small></p>
 </body></html>
